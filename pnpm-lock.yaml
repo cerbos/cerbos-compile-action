@@ -189,8 +189,8 @@ importers:
         specifier: 3.0.1
         version: 3.0.1
       cerbos-actions-common:
-        specifier: github:cerbos/cerbos-actions-common#0.0.38
-        version: https://codeload.github.com/cerbos/cerbos-actions-common/tar.gz/2271dd5a3a8c63a29ebabad3478f69a539ac12d2
+        specifier: github:cerbos/cerbos-actions-common#0.0.39
+        version: https://codeload.github.com/cerbos/cerbos-actions-common/tar.gz/545ebf6e848032682036458f4fdf2cef37b6ce52
     devDependencies:
       '@rollup/plugin-commonjs':
         specifier: 29.0.3
@@ -1017,10 +1017,10 @@ packages:
     resolution: {integrity: sha512-aa11Dv491GKnYqxaul3aRJ0szew7yMJMfZPnqD44NjGrZXoj62l41OEDDpdpC4eE2P88vBFfLuSyRhpG91NUvg==}
     engines: {node: 20 || >=22}
 
-  cerbos-actions-common@https://codeload.github.com/cerbos/cerbos-actions-common/tar.gz/2271dd5a3a8c63a29ebabad3478f69a539ac12d2:
-    resolution: {gitHosted: true, integrity: sha512-FdpHTUVb0qFwNiVd8cUdmSkCP0vMYdWxPPGjQ1ECziWwCX/YhxX3EWahhMAQ8pfnAJgAcF84PCjuctQT+e9oHg==, tarball: https://codeload.github.com/cerbos/cerbos-actions-common/tar.gz/2271dd5a3a8c63a29ebabad3478f69a539ac12d2}
+  cerbos-actions-common@https://codeload.github.com/cerbos/cerbos-actions-common/tar.gz/545ebf6e848032682036458f4fdf2cef37b6ce52:
+    resolution: {gitHosted: true, integrity: sha512-6AkizYGdgOzG8uZtvfvXd9RPuyeyZ7z5+pVNzG6SlM/KTH/YeSWfvMH3alf9/FOqYc4odtdSZVQ0TDaJdfXEmg==, tarball: https://codeload.github.com/cerbos/cerbos-actions-common/tar.gz/545ebf6e848032682036458f4fdf2cef37b6ce52}
     version: 0.0.0
-    engines: {node: 26.13.0, pnpm: 12.16.1}
+    engines: {node: 26.13.1, pnpm: 12.23.0}
 
   commondir@1.0.1:
     resolution: {integrity: sha512-W9pAhw0ja1Edb5GVdIF1mjZw/ASI0AlShXM83UUGe2DVr5TdAPEA1OA8m/g8zWp9x6On7gqufY+FatDbC3MDQg==}
@@ -1768,7 +1768,7 @@ snapshots:
     dependencies:
       balanced-match: 4.0.4
 
-  cerbos-actions-common@https://codeload.github.com/cerbos/cerbos-actions-common/tar.gz/2271dd5a3a8c63a29ebabad3478f69a539ac12d2:
+  cerbos-actions-common@https://codeload.github.com/cerbos/cerbos-actions-common/tar.gz/545ebf6e848032682036458f4fdf2cef37b6ce52:
     dependencies:
       '@actions/core': 3.0.1
       '@actions/io': 3.0.2
