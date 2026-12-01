@@ -29,7 +29,7 @@
   },
   "dependencies": {
     "@actions/core": "3.0.1",
-    "cerbos-actions-common": "github:cerbos/cerbos-actions-common#0.0.38"
+    "cerbos-actions-common": "github:cerbos/cerbos-actions-common#0.0.39"
   },
   "devDependencies": {
     "@rollup/plugin-commonjs": "29.0.3",
