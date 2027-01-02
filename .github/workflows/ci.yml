@@ -14,7 +14,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           node-version-file: ".node-version"
@@ -54,7 +54,7 @@ jobs:
         run: |
           pnpm run test
 
-      - uses: cerbos/cerbos-setup-action@ab70afd62087d1f879de6240f34100ce58bd9c4c # v1.9.17
+      - uses: cerbos/cerbos-setup-action@8e92824aed81d8d0e6b3d373962018060a508d1b # v1.9.18
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           version: "latest"
