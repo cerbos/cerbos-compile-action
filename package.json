@@ -32,22 +32,22 @@
     "cerbos-actions-common": "github:cerbos/cerbos-actions-common#0.0.39"
   },
   "devDependencies": {
-    "@rollup/plugin-commonjs": "29.0.3",
-    "@rollup/plugin-node-resolve": "16.0.3",
-    "@rollup/plugin-typescript": "12.3.1",
-    "@types/node": "26.6.11",
+    "@rollup/plugin-commonjs": "29.1.2",
+    "@rollup/plugin-node-resolve": "16.1.0",
+    "@rollup/plugin-typescript": "12.4.0",
+    "@types/node": "26.6.12",
     "glob-bin": "1.1.0",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.85.0",
     "oxlint": "^1.86.0",
     "oxlint-tsgolint": "^7.0.2003",
-    "rollup": "4.68.8",
+    "rollup": "4.71.1",
     "tslib": "^2.8.1",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3"
   },
   "engines": {
-    "node": "26.13.1",
-    "pnpm": "12.23.0"
+    "node": "26.15.1",
+    "pnpm": "12.31.0"
   },
-  "packageManager": "pnpm@12.23.0+sha512.02da94ffaf133f46074322afe552f90d40b5f71ae259aefbccdacc5085b1d617e98d65e0131f5748b9b67445978ee5055d7d59a473f1eef0d504854fefcd5975"
+  "packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0"
 }
